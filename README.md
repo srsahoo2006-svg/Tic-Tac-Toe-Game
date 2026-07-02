@@ -32,8 +32,7 @@ This is a two-player Tic Tac Toe game that runs entirely in the browser — no b
 
 ## 🖥️ Demo
 
-> Add a screenshot or GIF of your game here:
->
+
 > ```markdown
 > ![Gameplay Preview](assets/preview.gif)
 > ```
@@ -66,7 +65,7 @@ Just a modern web browser (Chrome, Firefox, Edge, Safari). No installations need
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/your-username/tic-tac-toe.git
+   git clone https://github.com/srsahoo2006-svg/Tic-Tac-Toe-Game.git
    ```
 2. Navigate into the project folder
    ```bash
